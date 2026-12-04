@@ -3,7 +3,7 @@
     [
       "overview",
       "1. Biggest changes & progression roadmap",
-      "The Korean November 25 pre-announcement describes a forthcoming overhaul, not an update already applied to Western servers. Character power moves toward equipment slots and roster-wide systems. November 25 transfer rules take precedence over earlier livestream reporting.",
+      "Part 2 is officially announced for NA/EU. The December 4 Western notes are the primary reference for this guide. Equipment progression shifts to slots and many systems are consolidated. Release date not announced; details may change.",
       [
         [
           "Equipment honing",
@@ -30,7 +30,7 @@
           "Removed; eligible materials and gear Quality compensated with tokens"
         ],
         [
-          "Accessory polishing",
+          "Accessory refining",
           "Slot-based progression"
         ],
         [
@@ -51,6 +51,27 @@
         ]
       ],
       [
+        [
+          "Western release status",
+          [
+            "Announcement",
+            "Status"
+          ],
+          [
+            [
+              "Part 2",
+              "Officially announced for NA/EU; release date TBA."
+            ],
+            [
+              "Powerpass sales",
+              "End December 16, 2026, in preparation for Part 2."
+            ],
+            [
+              "Earlier Korean information",
+              "Retained as supplementary context, not confirmed Western mechanics unless also in the December 4 notes."
+            ]
+          ]
+        ],
         [
           "Other Korean announcements reviewed",
           [
@@ -77,19 +98,19 @@
     [
       "equipment",
       "2. Equipment layout & progression",
-      "16 slots: two weapons, six armor slots, two Treasures and six accessories. New equipment is not destructible, sellable or tradable. New gear and accessories grant weapon power, vitality, physical/magical defense and main stats. Item-level replacement and slot Honing are separate.",
+      "16 slots: two weapons, six armor slots, two Artifacts and six accessories. New gear cannot be destroyed, sold or traded. It grants Weapon Power, Vitality, Physical/Magical Defense and Basic Stats. Item-level replacement and slot Honing are separate; Advanced Honing and Special Honing are being removed.",
       [
         [
           "Weapon (2)",
-          "Weapon, Vambrace"
+          "Weapon, Vambraces"
         ],
         [
           "Armor (6)",
-          "Helmet, Shoulders, Chestpiece, Pants, Gloves, Belt"
+          "Helm, Pauldrons, Chestpiece, Pants, Gloves, Belt"
         ],
         [
-          "Treasures (2)",
-          "Holy Relic, Seal"
+          "Artifacts (2)",
+          "Halidom, Sigil"
         ],
         [
           "Accessories (6)",
@@ -106,15 +127,15 @@
           [
             [
               "Weapon",
-              "Weapon, Vambrace, Belt, Holy Relic, Seal, Bracelet"
+              "Weapon, Vambraces, Belt, Halidom, Sigil, Bracelet"
             ],
             [
-              "Helmet",
-              "Helmet, Necklace"
+              "Helm",
+              "Helm, Necklace"
             ],
             [
-              "Shoulders",
-              "Shoulders, one Earring"
+              "Pauldrons",
+              "Pauldrons, one Earring"
             ],
             [
               "Chestpiece",
@@ -139,7 +160,7 @@
           [
             [
               "Existing Honing",
-              "Transfers to the corresponding slot, including existing Vambrace Honing."
+              "Transfers to the corresponding slot, including existing Vambraces Honing."
             ],
             [
               "Belt",
@@ -160,7 +181,7 @@
     [
       "conversion",
       "3. Equipment item-level conversion",
-      "The November 25 standard gear table uses exclusive lower and inclusive upper endpoints. The calculator and full table use the same 40 published ranges. Individual gear only, not character average or Sidereal weapons.",
+      "The official December 4 Western table confirms all 40 existing ranges: above the lower endpoint, up to and including the upper endpoint. Individual gear only, not character average or Sidereal Weapons.",
       [
         [
           1675,
@@ -300,7 +321,7 @@
             "Above",
             "Up to (inclusive)",
             "New rarity",
-            "Polish level",
+            "Refine level",
             "New item level"
           ],
           [
@@ -591,7 +612,7 @@
     [
       "materials",
       "4. Honing materials and quality compensation",
-      "The Quality system is removed entirely: gear and accessories no longer receive Quality, and the Quality Upgrade system is discontinued. Existing Quality Upgrade materials are removed and replaced with Part 2 Growth Material Exchange Tokens. Additional tokens are awarded for each weapon and armor slot according to the highest Quality piece held by the character for that slot; Sidereal weapons are excluded. Existing Artisan’s Energy carries over to its corresponding slot, as specified in the November 25 notice. Exact token payout amounts have not been supplied.",
+      "Quality is removed from gear and accessories, along with Quality upgrades. Existing Quality upgrade materials become Part 2 Upgrade Material Exchange Tokens. Additional tokens are based on the highest-Quality weapon or armor owned for each slot, excluding Sidereal Weapons. Artisan’s Energy carries over unchanged to the corresponding slot. Exact payout ratios are not stated.",
       [
         [
           "T3 honing and growth materials (except Honor Shards and pouches)",
@@ -619,27 +640,27 @@
         ],
         [
           "T4 Leapstones",
-          "Part 2 Growth Material Exchange Token"
+          "Part 2 Upgrade Material Exchange Token"
         ],
         [
           "Destiny Shards",
-          "Part 2 Growth Material Exchange Token"
+          "Part 2 Upgrade Material Exchange Token"
         ],
         [
           "Metallurgy books",
-          "Part 2 Growth Material Exchange Token"
+          "Part 2 Upgrade Material Exchange Token"
         ],
         [
           "Tailoring books",
-          "Part 2 Growth Material Exchange Token"
+          "Part 2 Upgrade Material Exchange Token"
         ],
         [
           "Quality upgrade materials",
-          "Part 2 Growth Material Exchange Token"
+          "Part 2 Upgrade Material Exchange Token"
         ],
         [
-          "T4 Circulation Leapstones / Transition Leapstones",
-          "Part 2 Growth Material Exchange Tokens"
+          "T4 Circulation Leapstones / Transfer Leapstones",
+          "Part 2 Upgrade Material Exchange Tokens"
         ]
       ],
       [
@@ -660,7 +681,7 @@
             ],
             [
               "Quality Upgrade materials",
-              "Removed and replaced with Part 2 Growth Material Exchange Tokens."
+              "Removed and replaced with Part 2 Upgrade Material Exchange Tokens."
             ],
             [
               "Existing weapon and armor Quality",
@@ -681,126 +702,126 @@
     [
       "sidereal",
       "5. Sidereal weapons",
-      "Sidereal Evolution and Sidereal Conversion are removed. Replacement Ella stage and item level depend on the old combination; later growth uses Polish to raise item level and weapon-slot Honing. Refunds are character-bound and reflect the difference between old expenditure and new progression costs. When both normal and Sidereal weapons are held, use the higher item level for replacement criteria. At Sidereal item level 1800 or above, the other weapon-derived slots (Vambrace, Belt, Holy Relic, Seal, Bracelet) use a normal Stage 25 weapon as reference. Some replacement weapon item levels are lower; weapon-slot Honing is a separate measure. The table follows the Korean reproduction, whose merged cells are expanded here.",
+      "Sidereal Weapon Evolution and Sidereal Conversion end. Replacement Elgic Infusion, item level and Honing depend on prior Evolution and Elgic Infusion. Refining later increases item level and weapon-slot Honing. Refunds of Sidereal Energy and Romantic Ingredient Kits are character-bound. If both weapon types are owned, the higher item level determines gear replacement. For Sidereal item level 1800 or higher, Vambraces, Belt, Halidom, Sigil and Bracelet use a Honing Level 25 weapon as the reference. Some replacement weapons have lower item levels; slot Honing is separate.",
       [
         [
-          "+0 / no Ella",
+          "+0 / no Elgic Infusion",
           1100,
-          "Ella 1",
+          "Elgic Infusion 1",
           1100
         ],
         [
-          "+1 / no Ella",
+          "+1 / no Elgic Infusion",
           1200,
-          "Ella 1",
+          "Elgic Infusion 1",
           1100
         ],
         [
-          "+2 / no Ella",
+          "+2 / no Elgic Infusion",
           1300,
-          "Ella 1",
+          "Elgic Infusion 1",
           1100
         ],
         [
-          "+3 / no Ella",
+          "+3 / no Elgic Infusion",
           1400,
-          "Ella 1",
+          "Elgic Infusion 1",
           1100
         ],
         [
-          "+4 / no Ella",
+          "+4 / no Elgic Infusion",
           1500,
-          "Ella 1",
+          "Elgic Infusion 1",
           1100
         ],
         [
-          "+5 / no Ella",
+          "+5 / no Elgic Infusion",
           1600,
-          "Ella 1",
+          "Elgic Infusion 1",
           1100
         ],
         [
-          "+6 / no Ella",
+          "+6 / no Elgic Infusion",
           1625,
-          "Ella 2",
+          "Elgic Infusion 2",
           1625
         ],
         [
-          "+7 / no Ella",
+          "+7 / no Elgic Infusion",
           1635,
-          "Ella 2",
+          "Elgic Infusion 2",
           1625
         ],
         [
-          "+6 / Ella 1",
+          "+6 / Elgic Infusion 1",
           1650,
-          "Ella 2",
+          "Elgic Infusion 2",
           1625
         ],
         [
-          "+7 / Ella 1",
+          "+7 / Elgic Infusion 1",
           1665,
-          "Ella 2",
+          "Elgic Infusion 2",
           1625
         ],
         [
-          "+6 / Ella 2",
+          "+6 / Elgic Infusion 2",
           1675,
-          "Ella 2",
+          "Elgic Infusion 2",
           1625
         ],
         [
-          "+8 / no Ella",
+          "+8 / no Elgic Infusion",
           1645,
-          "Ella 2",
+          "Elgic Infusion 2",
           1625
         ],
         [
-          "+7 / Ella 2",
+          "+7 / Elgic Infusion 2",
           1695,
-          "Ella 3",
+          "Elgic Infusion 3",
           1735
         ],
         [
-          "+7 / Ella 3",
+          "+7 / Elgic Infusion 3",
           1785,
-          "Ella 3",
+          "Elgic Infusion 3",
           1735
         ],
         [
-          "+8 / Ella 1",
+          "+8 / Elgic Infusion 1",
           1680,
-          "Ella 3",
+          "Elgic Infusion 3",
           1735
         ],
         [
-          "+8 / Ella 2",
+          "+8 / Elgic Infusion 2",
           1715,
-          "Ella 3",
+          "Elgic Infusion 3",
           1735
         ],
         [
-          "+8 / Ella 3",
+          "+8 / Elgic Infusion 3",
           1775,
-          "Ella 3",
+          "Elgic Infusion 3",
           1735
         ],
         [
-          "+9 / Ella 2",
+          "+9 / Elgic Infusion 2",
           1745,
-          "Ella 3",
+          "Elgic Infusion 3",
           1735
         ],
         [
-          "+9 / Ella 3",
+          "+9 / Elgic Infusion 3",
           1800,
-          "Ella 4",
+          "Elgic Infusion 4",
           1840
         ],
         [
-          "+10 / Ella 3",
+          "+10 / Elgic Infusion 3",
           1830,
-          "Ella 4 / Polish 5",
+          "Elgic Infusion 4 / Refine 5",
           1865
         ]
       ],
@@ -810,133 +831,153 @@
           [
             "Existing Sidereal",
             "Sidereal Energy (character-bound)",
-            "Romantic Material Kits"
+            "Romantic Ingredient Kits (character-bound)"
           ],
           [
             [
-              "+0 / no Ella",
+              "+0 / no Elgic Infusion",
               0,
               "0"
             ],
             [
-              "+1 / no Ella",
+              "+1 / no Elgic Infusion",
               1,
               "10"
             ],
             [
-              "+2 / no Ella",
+              "+2 / no Elgic Infusion",
               3,
               "310"
             ],
             [
-              "+3 / no Ella",
+              "+3 / no Elgic Infusion",
               8,
               "810"
             ],
             [
-              "+4 / no Ella",
+              "+4 / no Elgic Infusion",
               18,
               "1,810"
             ],
             [
-              "+5 / no Ella",
+              "+5 / no Elgic Infusion",
               28,
               "3,310"
             ],
             [
-              "+6 / no Ella",
+              "+6 / no Elgic Infusion",
               20,
               "3,000"
             ],
             [
-              "+7 / no Ella",
+              "+7 / no Elgic Infusion",
               40,
               "7,000"
             ],
             [
-              "+6 / Ella 1",
+              "+6 / Elgic Infusion 1",
               40,
               "11,500"
             ],
             [
-              "+7 / Ella 1",
+              "+7 / Elgic Infusion 1",
               60,
               "15,500"
             ],
             [
-              "+6 / Ella 2",
+              "+6 / Elgic Infusion 2",
               60,
               "20,000"
             ],
             [
-              "+8 / no Ella",
+              "+8 / no Elgic Infusion",
               70,
               "12,000"
             ],
             [
-              "+7 / Ella 2",
+              "+7 / Elgic Infusion 2",
               20,
               "12,000"
             ],
             [
-              "+7 / Ella 3",
+              "+7 / Elgic Infusion 3",
               20,
               "14,500"
             ],
             [
-              "+8 / Ella 1",
+              "+8 / Elgic Infusion 1",
               30,
               "8,500"
             ],
             [
-              "+8 / Ella 2",
+              "+8 / Elgic Infusion 2",
               50,
               "17,000"
             ],
             [
-              "+8 / Ella 3",
+              "+8 / Elgic Infusion 3",
               50,
               "19,500"
             ],
             [
-              "+9 / Ella 2",
+              "+9 / Elgic Infusion 2",
               80,
               "24,000"
             ],
             [
-              "+9 / Ella 3",
+              "+9 / Elgic Infusion 3",
               20,
               "10,500"
             ],
             [
-              "+10 / Ella 3",
+              "+10 / Elgic Infusion 3",
               0,
               "0"
             ]
           ]
         ],
         [
-          "Selected weapon-slot Honing stages (November 25 reporting)",
+          "Complete weapon-slot Honing transfer (Western notes)",
           [
-            "Existing weapon",
-            "Weapon-slot Honing"
+            "Existing Evolution / Elgic Infusion",
+            "Honing level"
           ],
           [
             [
-              "+8 / Ella 3",
-              "Stage 20"
+              "+0 to +7 / no Elgic Infusion",
+              0
             ],
             [
-              "+9 / Ella 2",
-              "Stage 22"
+              "+6 or +7 / Elgic Infusion 1; +6 / Elgic Infusion 2",
+              9
             ],
             [
-              "+9 / Ella 3",
-              "Stage 25"
+              "+8 / no Elgic Infusion",
+              11
             ],
             [
-              "+10 / Ella 3",
-              "Stage 25"
+              "+7 / Elgic Infusion 2",
+              12
+            ],
+            [
+              "+7 / Elgic Infusion 3; +8 / Elgic Infusion 1",
+              14
+            ],
+            [
+              "+8 / Elgic Infusion 2",
+              18
+            ],
+            [
+              "+8 / Elgic Infusion 3",
+              20
+            ],
+            [
+              "+9 / Elgic Infusion 2",
+              22
+            ],
+            [
+              "+9 or +10 / Elgic Infusion 3",
+              25
             ]
           ]
         ]
@@ -945,7 +986,7 @@
     [
       "accessories",
       "6. Accessories and bracelets",
-      "Qualifying accessories receive Mana Infusion Scrolls in six grades and retain their existing trade limits. H/M/L means High/Mid/Low roll. For Ancient accessories, quality must be at least 67 and effects must be eligible; the third effect only matters for H/H/H or H/H/M combinations. Qualifying Relic support necklaces and rings with H/H also receive grade 5. For bracelets, the highest-performing eligible rolled or partially rolled T4 bracelet on each character converts to a Seal Mana Infusion Scroll (grade 1–21, with grade 1 the strongest). The game evaluates DPS and support effect combinations and selects the better result, except DPS classes cannot transfer a bracelet containing only support options. Relic bracelets are assessed using Ancient-equivalent values. All other T4 bracelets, including unrolled ones, convert to dismantling materials exchangeable for silver. T3 bracelets are removed without compensation. The published November 25 notice gives effect tiers, not a complete scoring formula or exact grade cutoffs. Even within one tier, effects and roll strengths can differ. Accessory Polish and bracelet effect assignment/rarity upgrade end. Scrolls match the accessory slot and remaining trade count; partially polished accessories follow the same valid-option rules. Ineligible T4 accessories become Radiant Gem Fragments according to Polish level, exchangeable for Silver. Tier 3 and lower accessories are removed without replacement. Official KR clarification (27 November 2026): Accessories with the maximum Enlightenment points available for their rarity are included in the replacement eligibility criteria for both T4 Ancient and T4 Relic accessories. Existing quality, valid-option, scroll-grade and trade-count rules remain applicable. Western implementation is not yet confirmed.",
+      "Qualifying T4 accessories receive slot-specific Magick Infusion Scrolls (grades 1–6) with the same remaining trade count. The Western notes explicitly include accessories with maximum Enlightenment Points for their grade in the replacement criteria. Ancient accessories require Quality 67+ and eligible effects; Relic necklaces and rings require Quality 67+ and support H/H effects. The third effect matters only for H/H/H and H/H/M. Ineligible T4 accessories become Luminous Gem Shards according to Refine level, exchangeable for Silver; T3 and lower are removed. Accessory Refining and Bracelet imbuing/promotion end; Bracelet Bonus Rework Tickets become Part 2 Upgrade Material Exchange Tokens. Each character’s best eligible imbued T4 Bracelet becomes a Sigil Magick Infusion Scroll (grades 1–21; grade 1 strongest). DPS/support performance is assessed separately, taking the better grade; support-only effects are excluded for DPS classes (all except Bard, Artist, Paladin and Valkyrie). Relic Bracelets are evaluated at Ancient-equivalent values. Other T4 Bracelets become dismantling results exchangeable for Silver; T3 Bracelets are removed. The exact score formula is not published.",
       [
         [
           "H/H/H",
@@ -983,39 +1024,39 @@
           "Valid accessory options by slot",
           [
             "Role / slot",
-            "First two valid options",
-            "Third valid option"
+            "First and second valid effects",
+            "Third valid effect"
           ],
           [
             [
               "DPS Necklace",
-              "Additional Damage %; Damage to Enemies %",
-              "Attack Power +; Weapon Power +"
+              "Additional Damage %",
+              "Atk. Power +; Weapon Power +; Damage to Enemies %"
             ],
             [
-              "DPS Earring",
-              "Attack Power %; Weapon Power %",
-              "Attack Power +; Weapon Power +"
+              "DPS Earrings",
+              "Atk. Power %",
+              "Weapon Power %"
             ],
             [
               "DPS Ring",
-              "Crit Rate %; Crit Damage %",
-              "Attack Power +; Weapon Power +"
+              "Crit Rate %",
+              "Crit Damage %"
             ],
             [
               "Support Necklace",
-              "Brand Power %; identity gauge gain %",
-              "Weapon Power +; Max HP +"
+              "Brand Power %",
+              "Weapon Power +; Max HP +; Serenade, Piety and Harmony Gauge Gain %"
             ],
             [
-              "Support Earring",
-              "Weapon Power %; Weapon Power +",
-              "Max HP +; party shield %; party healing %"
+              "Support Earrings",
+              "Weapon Power % or Weapon Power +",
+              "Max HP +; Party Member Shield Effect %; Party Member Recovery Effect %"
             ],
             [
               "Support Ring",
-              "Ally Attack Power Enhancement Effect %; Ally Damage Enhancement Effect %",
-              "Weapon Power +; Max HP +"
+              "Ally Atk. Power Enhancement Effect %",
+              "Weapon Power +; Max HP +; Ally Damage Enhancement Effect %"
             ]
           ]
         ],
@@ -1106,7 +1147,7 @@
             ],
             [
               "Do not assume",
-              "Three open lines are a practical target, not a conversion requirement or guaranteed high scroll grade. Only the best eligible bracelet per character yields a scroll. Avoid expensive speculative purchases before Western rules are announced."
+              "Three open lines are a practical target, not a requirement or guaranteed high scroll grade. Only the best eligible bracelet per character yields a scroll. Exact score thresholds are not published; avoid expensive speculative purchases."
             ]
           ]
         ]
@@ -1115,7 +1156,7 @@
     [
       "stones",
       "7. Engravings and ability stones",
-      "All engravings start at Relic rank 0; Legendary books are no longer used. One fully faceted stone with the highest eligible activation-point total determines Engraving Slot Upgrades. Minimum total is 4. DPS characters need two DPS engravings; support characters may use two support or two DPS engravings. Awakening qualifies for both. Mixed-role pairs do not qualify solely because each is on a list. Point distribution matters; negative effects do not. Points are effective activation points, not raw faceting numbers. The supplied transfer table does not identify the extra 4+4 item.",
+      "Relic Level 0 becomes the base engraving effect; Legendary Engraving Recipes can no longer be used. Ability Stones and Faceting are removed. The highest eligible faceted Stone determines Engraving Slot Upgrades if it has at least 4 total Nodes. DPS requires two DPS engravings; support may use two support or two DPS engravings. Awakening qualifies for both. Distribution matters; Reduction Effects do not. The published 2+2 to 4+4 patterns refer to the listed engraving Nodes, not raw faceting successes. The extra 4+4 item is not specified.",
       [
         [
           "Ability stones",
@@ -1149,9 +1190,9 @@
           ]
         ],
         [
-          "Engraving Slot Upgrade level by activation point total",
+          "Engraving Slot Upgrade level by total Nodes",
           [
-            "Activation point total",
+            "Total Nodes",
             "Engraving Slot Upgrade level applied"
           ],
           [
@@ -1198,24 +1239,24 @@
             ],
             [
               "Unused faceted stone, valid pair, total 4",
-              "Transcendence Powder."
+              "Powder of Transcendence."
             ],
             [
               "Unfaceted stone or invalid engraving pair",
-              "Transcendence Powder according to rarity; activation points do not affect invalid-pair payout."
+              "Powder of Transcendence according to rarity; activation points do not affect invalid-pair payout."
             ],
             [
-              "Soaring Stone Engraving Designation Kit",
-              "Ancient Holy Transcendence Powder."
+              "Soaring Stone Engraving Setting Kit",
+              "Ancient Sacred Transcendent Powder."
             ],
             [
-              "Transcendence Powder",
+              "Powder of Transcendence",
               "Will be exchangeable for Silver through a shop."
             ]
           ]
         ],
         [
-          "Future progression (earlier plan)",
+          "Additional KR plan · future engraving progression",
           [
             "System",
             "Planned change"
@@ -1232,7 +1273,7 @@
     [
       "gems",
       "8. Gems",
-      "Tradable gems become roster-shared, with simultaneous use by multiple characters. Character-bound gems remain restricted. A new higher-tier gem, provisionally called Sacred Radiance Gem, is introduced above T4 level 10. Three T4 level 10 gems make the first Sacred Radiance gem, then two same-level gems make the next level. Maximum level is not specified. Important exception: qualifying T4 level 8 Radiance Gems obtained through previous paid growth events/products or Paradise content are converted into a selection box instead of the standard same-level conversion. Choose one new non-tradable T4 level 8 gem or one new tradable T4 level 7 gem. Choosing the tradable level 7 option allows you to trade it or use it for gem fusion. This exception applies only to gems from the specified acquisition routes, not every level 8 gem. Gems are kept in Material Storage and can be assigned to desired skills. Previous equipping conditions and presets are removed, with preset expansion costs refunded. Old gems are unequipped; replacements arrive in shared storage, and standard replacement preserves binding status. Gems below Tier 3 are removed without replacement.",
+      "Tradable Gems become roster-wide and can be used by multiple characters simultaneously. Character-bound Gems stay restricted. New Tier 4 Radiant Gems are above Brilliant Gem level 10: three Lv. 10 Brilliant Gems make one Lv. 1 Radiant Gem; two same-level Radiant Gems make one at the next level. No maximum is stated. Eligible Lv. 8 Brilliant Gems from paid growth packages or Paradise become selection chests: choose a new untradable Lv. 8 Brilliant Gem or a new tradable Lv. 7 Brilliant Gem. Gems move to Material Storage, skills can be assigned freely, preset expansion costs are refunded, and standard replacements retain binding status. Gems below Tier 3 and Tier 3 Lv. 1–2 are removed without replacement.",
       [
         [
           "Below T3",
@@ -1244,39 +1285,39 @@
         ],
         [
           "T3 Lv. 3",
-          "T4 Radiance Gem Lv. 1"
+          "T4 Brilliant Gem Lv. 1"
         ],
         [
           "T3 Lv. 4",
-          "T4 Radiance Gem Lv. 2"
+          "T4 Brilliant Gem Lv. 2"
         ],
         [
           "T3 Lv. 5",
-          "T4 Radiance Gem Lv. 3"
+          "T4 Brilliant Gem Lv. 3"
         ],
         [
           "T3 Lv. 6",
-          "T4 Radiance Gem Lv. 4"
+          "T4 Brilliant Gem Lv. 4"
         ],
         [
           "T3 Lv. 7",
-          "T4 Radiance Gem Lv. 5"
+          "T4 Brilliant Gem Lv. 5"
         ],
         [
           "T3 Lv. 8",
-          "T4 Radiance Gem Lv. 6"
+          "T4 Brilliant Gem Lv. 6"
         ],
         [
           "T3 Lv. 9",
-          "T4 Radiance Gem Lv. 7"
+          "T4 Brilliant Gem Lv. 7"
         ],
         [
           "T3 Lv. 10",
-          "T4 Radiance Gem Lv. 8"
+          "T4 Brilliant Gem Lv. 8"
         ],
         [
           "T4 Lv. 1–10",
-          "Same-level Radiance Gem (special exceptions below)"
+          "Same-level Brilliant Gem (special exceptions below)"
         ]
       ],
       [
@@ -1289,27 +1330,27 @@
           ],
           [
             [
-              "T4 Lv. 8 Radiance Gem from paid growth products (previous paid events)",
-              "New non-tradable T4 Lv. 8 Radiance Gem",
-              "New tradable T4 Lv. 7 Radiance Gem (can be fused)"
+              "T4 Lv. 8 Brilliant Gem from paid growth products (previous paid events)",
+              "New non-tradable T4 Lv. 8 Brilliant Gem",
+              "New tradable T4 Lv. 7 Brilliant Gem (can be fused)"
             ],
             [
-              "T4 Lv. 8 Radiance Gem from Paradise content",
-              "New non-tradable T4 Lv. 8 Radiance Gem",
-              "New tradable T4 Lv. 7 Radiance Gem (can be fused)"
+              "T4 Lv. 8 Brilliant Gem from Paradise content",
+              "New non-tradable T4 Lv. 8 Brilliant Gem",
+              "New tradable T4 Lv. 7 Brilliant Gem (can be fused)"
             ]
           ]
         ],
         [
-          "Earlier gem roadmap",
+          "Additional KR plans · earlier gem roadmap",
           [
             "System",
             "Planned change"
           ],
           [
             [
-              "Sacred Radiance Gems",
-              "Earlier discussion targeted level 2 initially; final maximum and rollout not confirmed by the November 25 conversion notice."
+              "Radiant Gems",
+              "Earlier Korean discussion targeted level 2 initially. The December 4 Western announcement does not state a maximum or rollout schedule."
             ],
             [
               "Possible gem effects",
@@ -1322,7 +1363,7 @@
     [
       "combat",
       "9. Combat, Ark Passive and cards",
-      "Ark Passive becomes a combat-style and stat allocation system, available at Combat Level 50. Prowess replaces Domination, Endurance and Expertise, and increases Damage to Enemies and Ally Attack Power Enhancement Effect according to its value. The Karma and Skill Rune systems are removed. Card effects become always-active Signature Effects. November 18 multi-crit is a separate live-server balance change, not a guarantee of final Part 2 balance.",
+      "Ark Passive becomes a Combat Style and stat allocation system available at Combat Level 50. Prowess replaces Domination, Endurance and Expertise, increasing Damage to Enemies and Ally Atk. Power Enhancement Effect. Karma and Skill Runes are removed. Card effects become always-active Representative Effects. November 18 multi-crit is a separate KR live-server balance change.",
       [
         [
           "Evolution",
@@ -1398,8 +1439,8 @@
               "Removed; class Enlightenment passives and skill effects adjusted accordingly."
             ],
             [
-              "Super Awakening skills",
-              "Existing Leap enhancements reworked as Super Awakening skill Tripods."
+              "Hyper Awakening skills",
+              "Existing Leap enhancements reworked into Hyper Awakening skill Skill Trees."
             ]
           ]
         ],
@@ -1412,7 +1453,7 @@
           [
             [
               "Karma rank and level growth items",
-              "Removed and replaced with Part 2 Growth Material Exchange Tokens."
+              "Removed and replaced with Part 2 Upgrade Material Exchange Tokens."
             ],
             [
               "Existing Karma progression",
@@ -1425,14 +1466,14 @@
           ]
         ],
         [
-          "Cards and Signature Effects",
+          "Cards and Representative Effects",
           [
             "System / item",
             "Part 2 change"
           ],
           [
             [
-              "Signature Effects",
+              "Representative Effects",
               "Always-active passive effects based on cards held. When identical or similar effects overlap, only the strongest is applied."
             ],
             [
@@ -1446,7 +1487,7 @@
           ]
         ],
         [
-          "Rune removal: earlier design goals",
+          "Additional KR plans · Rune removal design goals",
           [
             "System",
             "Planned compensation"
@@ -1467,14 +1508,14 @@
     [
       "raids",
       "10. Raids, Gold & Combat Power",
-      "The end content lineup and rewards change. After all six designated Gold earners have earned their weekly Gold rewards, additional characters can earn Character-bound Gold by clearing end content. Free extra rewards are removed.",
+      "The Western notes confirm the revised end content lineup and rewards: once all six designated Gold earners finish their weekly Gold rewards, the seventh character onward can earn character-bound Gold from end content. Free View Reward is removed.",
       [
         [
-          "Shadow Raid: Witch of Agony, Serca / Precept-Keeper of Death, Belgardin",
+          "Shadow Raid: Witch of Agony, Serca / Belgardin, Arbiter of Death",
           "End content"
         ],
         [
-          "Abyss Dungeon: Cathedral of the Horizon",
+          "Abyss Dungeon: Horizon Cathedral",
           "End content"
         ],
         [
@@ -1498,7 +1539,7 @@
           "Playable only through a new system"
         ],
         [
-          "Chaos Dungeon / Kurzan Front / Chaos Gate / Ebony Cube / Origin Island Battle Arena",
+          "Chaos Dungeon / Kurzan Front / Chaos Gate / Ebony Cube / Primal Island",
           "Removed"
         ]
       ],
@@ -1512,7 +1553,7 @@
           [
             [
               "Cores",
-              "More Cores from clears and extra rewards."
+              "More Cores from clears and View Reward."
             ],
             [
               "Entry levels and clear Gold",
@@ -1523,20 +1564,20 @@
               "Character-bound Gold after all six designated Gold earners complete their weekly Gold rewards."
             ],
             [
-              "Free extra rewards",
+              "Free View Reward",
               "Removed."
             ],
             [
               "Unique materials from existing end content",
-              "Removed and replaced with Part 2 Growth Material Exchange Tokens."
+              "Removed and replaced with Part 2 Upgrade Material Exchange Tokens."
             ],
             [
-              "PC Bang premium",
-              "Additional extra-rewards chance benefit removed."
+              "Playtime Premium",
+              "Additional View Reward chances removed."
             ],
             [
-              "Raid eligibility (earlier plan)",
-              "Both item level and Combat Power; exact thresholds not announced."
+              "Raid eligibility (additional KR plan)",
+              "Item level and Combat Power were discussed in KR; not specified in the December 4 Western notes."
             ]
           ]
         ],
@@ -1564,7 +1605,7 @@
               "No longer awarded."
             ],
             [
-              "Loot Auction / extra rewards",
+              "Loot Auction / View Reward",
               "No longer provided."
             ]
           ]
@@ -1577,7 +1618,7 @@
           ],
           [
             [
-              "Ancient Elveria – Oreha’s Well",
+              "Ancient Ruins of Elveria to Well of Oreha",
               "All rewards removed."
             ],
             [
@@ -1594,24 +1635,24 @@
           ],
           [
             [
-              "Ebony Cube entry tickets",
-              "1st–5th Forbidden and 1st–4th Unlock tickets removed and replaced with Part 2 Growth Material Exchange Tokens."
+              "Cube Entrance Tickets",
+              "Forbiddance 1–5 and Unlock 1–4 tickets become Part 2 Upgrade Material Exchange Tokens."
             ],
             [
               "Aura of Resonance / Rest Bonus",
               "Accumulated amounts and related items removed without replacement."
             ],
             [
-              "Recovery Elixirs",
-              "Use Aura of Resonance and Rest Bonus Recovery Elixirs before maintenance."
+              "Recovery Brews",
+              "Use Aura of Resonance and Rest Bonus Recovery Brews before maintenance."
             ],
             [
-              "Sand of Trials",
+              "Sand of Trial",
               "Use up through Haal’s Hourglass before maintenance; unused sand removed without replacement."
             ],
             [
               "New Rest Bonus",
-              "The new Part 2 system provides Rest Bonus in a new form."
+              "A new Rest Bonus system is planned."
             ]
           ]
         ]
@@ -1620,7 +1661,7 @@
     [
       "life",
       "11. Horizontal progression and economy",
-      "Trade Skills, sailing, the Roster Stronghold, pets and the economy are reworked. The detailed tables below preserve the replacement and removal distinctions in the supplied developer-note excerpts.",
+      "The Western notes confirm reworks to Trade Skills, sailing, Stronghold, pets and the economy. Korean-only details and potential economic effects are identified separately.",
       [
         [
           "Trade Skills",
@@ -1628,7 +1669,7 @@
         ],
         [
           "Trade Skill materials",
-          "Unified into Crystals of Life"
+          "Unified into Life Crystals"
         ],
         [
           "Trade Skill tools",
@@ -1640,7 +1681,7 @@
         ],
         [
           "Pirate Coins",
-          "Converted to Ocean Coins"
+          "Converted to High Seas Coins"
         ],
         [
           "Sailing co-op",
@@ -1655,7 +1696,7 @@
           "Removed"
         ],
         [
-          "Pet Ranch",
+          "Pet Shelter",
           "Removed"
         ],
         [
@@ -1693,7 +1734,7 @@
             ],
             [
               "Foraging / Logging / Mining / Hunting / Fishing / Excavating",
-              "All activities award Crystals of Life."
+              "All activities award Life Crystals."
             ],
             [
               "Skills and minigames",
@@ -1709,7 +1750,7 @@
             ],
             [
               "Trade Skill tiers",
-              "Removed; regular gatherables become Crystals of Life, Stronghold farm gatherables become bound Crystals of Life."
+              "Removed; regular gatherables become Life Crystals, Stronghold farm gatherables become bound Life Crystals."
             ],
             [
               "Tier research costs",
@@ -1717,7 +1758,7 @@
             ],
             [
               "Existing Trade Skill materials",
-              "Removed; eligible materials replaced with Crystals of Life according to per-material Market conversion criteria."
+              "Removed; eligible materials replaced with Life Crystals according to per-material Market conversion criteria."
             ]
           ]
         ],
@@ -1734,11 +1775,11 @@
             ],
             [
               "Below-Legendary tools",
-              "Replaced with Crystals of Life of the same bound status."
+              "Replaced with Life Crystals of the same bound status."
             ],
             [
               "Tool Crafting Kits / Restoration Kits / Crafting Parts",
-              "Replaced with Crystals of Life of the same bound status."
+              "Replaced with Life Crystals of the same bound status."
             ],
             [
               "Trade Skill charms and charm chests",
@@ -1746,7 +1787,7 @@
             ],
             [
               "Other obsolete Trade Skill items",
-              "Eligible items replaced with Crystals of Life; items not designated for replacement are removed."
+              "Eligible items replaced with Life Crystals; items not designated for replacement are removed."
             ]
           ]
         ],
@@ -1766,7 +1807,7 @@
               "Epic + Legendary + Relic owned → unified Relic Cals; two of these owned → unified Legendary Cals."
             ],
             [
-              "Crew Application Forms",
+              "Crew Applications",
               "Existing forms replaced with new upgrade forms. Same-name forms upgrade crew members that have not reached maximum rarity."
             ],
             [
@@ -1779,7 +1820,7 @@
             ],
             [
               "Pirate Coins",
-              "Removed and replaced with Ocean Coins at a set ratio."
+              "Removed and replaced with High Seas Coins at a set ratio."
             ],
             [
               "Sailing Co-op Quests",
@@ -1811,23 +1852,23 @@
               "Stronghold farm-related effects adjusted."
             ],
             [
-              "Pet Proficiency",
-              "Removed; pets can be upgraded immediately from pet storage if the required Pet Growth Token is held."
+              "Pet Expertise",
+              "Removed; pets can be upgraded immediately from pet storage if the required Pet Enhancement Token is held."
             ],
             [
-              "Pet Ranch / Cookie Workshop",
+              "Pet Shelter / Cookie Workshop",
               "Removed."
             ],
             [
-              "Pet Proficiency Potion from returning a pet",
-              "Replaced with Pet Growth Token."
+              "Pet Expertise Potion from returning a pet",
+              "Replaced with Pet Enhancement Token."
             ],
             [
               "Obsolete ranch and workshop items",
               "Removed or replaced depending on item type."
             ],
             [
-              "Jelly Cookie exchange rewards",
+              "Jam Cookie exchange rewards",
               "Available through another shop for Adventurer’s Seals."
             ]
           ]
@@ -1852,8 +1893,8 @@
               "Below a threshold, Pheons are charged on top of the existing Gold fee. Once charged, restore Trust to 0 or above to stop the fee."
             ],
             [
-              "New accounts",
-              "Additional Pheon fee applies immediately if Trust is insufficient; lifted by obtaining Trust above a threshold or registering STOVE mobile OTP."
+              "New accounts (KR-only rule)",
+              "Additional Pheon fee applies immediately if Trust is insufficient; lifted by obtaining Trust above a threshold or registering STOVE mobile OTP. Not stated in the Western notes."
             ],
             [
               "Auction House",
@@ -1889,7 +1930,7 @@
               "Achievements no longer completable become Legacy; rank XP remains counted, and previously excluded Legacy rank XP is restored."
             ],
             [
-              "Hero’s Crest",
+              "Champion’s Crest",
               "Removed; grade determines the insignia and title awarded."
             ],
             [
@@ -1898,15 +1939,19 @@
             ],
             [
               "Regular Secret Maps",
-              "Removed and replaced with Part 2 Growth Material Exchange Tokens based on obtainable item value."
+              "Removed and replaced with Part 2 Upgrade Material Exchange Tokens based on obtainable item value."
             ],
             [
               "Trade Skill Secret Maps",
-              "Removed and replaced with Crystals of Life based on obtainable Trade Skill item value and map tier."
+              "Removed and replaced with Life Crystals based on obtainable Trade Skill item value and map tier."
             ],
             [
-              "Jumping Style Support",
+              "Powerpass Style Support",
               "Ends; apply unused Style Support before maintenance."
+            ],
+            [
+              "Powerpass sales",
+              "End December 16, 2026; not a Part 2 release date."
             ]
           ]
         ],
@@ -1932,7 +1977,7 @@
     [
       "checklist",
       "12. What to do before Part 2 launches",
-      "Use this checklist for each character and your roster before the Part 2 maintenance. The November 25 Korean notice recommends using or exchanging items that would otherwise disappear or lose their current use. The bracelet priorities below are practical advice, not a guaranteed scroll grade. Verify Western implementation and timing before spending gold or making irreversible decisions. Progress is saved locally in this browser. Optional preparation: finish desired achievements for content being removed and review Market listings; do not assume all listed items will be returned.",
+      "Official Western preparation recommendations plus practical community advice. Complete before the Part 2 scheduled maintenance (date TBA). Powerpass sales end December 16, 2026. Checklist progress is saved locally; bracelet rolling priorities are not guaranteed scroll grades.",
       [],
       []
     ],
@@ -1959,7 +2004,7 @@
         ],
         [
           "High-quality accessory owners",
-          "Mana Infusion Scroll compensation for eligible options and Quality ≥67"
+          "Magick Infusion Scroll compensation for eligible options and Quality ≥67"
         ],
         [
           "Trade Skill players",
@@ -1980,16 +2025,17 @@
   "tasks": [
     "Exchange eligible leftover T3 honing materials (destruction/guardian stones, leapstones, etc.) at the Honing Material Exchange NPC for T4 materials before maintenance. Honor Shards and shard pouches are replaced with Silver instead.",
     "Fuse leftover T3 damage and cooldown gems at Lv. 1–2 up to at least Lv. 3 before maintenance; otherwise they are deleted without replacement.",
-    "Before KR Part II maintenance, review the quality, eligible effects and Enlightenment points of your T4 accessories. The November 27 official clarification explicitly addresses accessories with maximum Enlightenment points for their rarity. Do not assume Western compensation rules will be identical.",
+    "Review Quality, eligible effects and Enlightenment Points of your T4 accessories. The Western notes explicitly include maximum Enlightenment Points for the accessory’s grade in replacement eligibility. See Section 6.",
     "Check every character's T4 bracelets. Prioritize Ancient bracelets with any two of Crit / Spec / Swift + 3 open roll lines (DPS), or Spec + Swift + 3 open lines (support). Roll promising unrolled bracelets; compare against your current best using the Section 6 tier tables. Relic and partially rolled bracelets may also qualify. Keep your strongest eligible bracelet until conversion; only one scroll per character.",
-    "Use Aura of Resonance Recovery Elixirs and consume existing Aura of Resonance through eligible content before maintenance. Remaining aura and Recovery Elixirs are deleted, not compensated.",
-    "Use Rest Bonus Recovery Elixirs and consume existing rest bonus by running eligible daily content before maintenance. Old rest bonus and Recovery Elixirs do not carry over.",
-    "Spend all Sand of Trials by running Haal’s Hourglass content before maintenance; unused sand is deleted without replacement.",
+    "Use Aura of Resonance Recovery Brews and consume existing Aura of Resonance through eligible content before maintenance. Remaining aura and Recovery Brews are deleted, not compensated.",
+    "Use Rest Bonus Recovery Brews and consume existing rest bonus by running eligible daily content before maintenance. Old rest bonus and Recovery Brews do not carry over.",
+    "Spend all Sand of Trial by running Haal’s Hourglass content before maintenance; unused sand is deleted without replacement.",
     "Guild officers: distribute the guild's remaining guild Bloodstones to members before maintenance. Undistributed guild Bloodstones disappear; character-held Sylmael Bloodstones convert to silver at a set ratio (exact rate not provided).",
-    "Apply any unused Jumping Growth / Powerpass style support to the intended character before maintenance; the style-support feature ends."
+    "Apply any unused Jumping Growth / Powerpass style support to the intended character before maintenance; the style-support feature ends.",
+    "Complete any desired achievements in Chaos Dungeon, Chaos Gate, Ebony Cube and Primal Island before they are removed."
   ],
-  "source": "https://lostark.game.onstove.com/News/Notice/Views/13608",
-  "status": "Reviewed 25 November 2026 against accessible Korean reproductions of notice 13608, November 20 livestream reporting, supplied translated excerpts and official October/November balance PDFs. Direct STOVE access remains unavailable. Working translations, unpublished rates and Western implementation remain unconfirmed.",
+  "source": "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems",
+  "status": "Primary source: official Western Part 2 announcement, December 4, 2026. Announced for NA/EU; no release date yet, and details may change before release. Earlier Korean-only plans and community interpretations are labeled separately.",
   "headers": {
     "conversion": [
       "Old item level",
@@ -2017,6 +2063,7 @@
     ]
   },
   "history": [
+    "4 Dec 2026 · Official Western Part 2 notes now primary source. Updated official terminology, accessory valid-effect rules, full Sidereal Honing transfer, preparation checklist and Powerpass sales deadline. All 40 standard conversion ranges confirmed unchanged. KR-only plans and community speculation retained and labeled.",
     "29 Nov 2026 · Incorporated the official November 27 Korean accessory compensation clarification covering maximum Enlightenment points for T4 Ancient and Relic accessories. Updated eligibility guidance while retaining existing scroll-grade tables. Western implementation remains unconfirmed.",
     "27 Nov 2026 · Sorted equipment conversion tables and gain chart highest-first. Both tables show levels 1730 and above by default, with lower ranges in expandable sections. All conversion values preserved.",
     "27 Nov 2026 · Improved individual gear conversion calculator: standard T4 five-level steps by default, optional intermediate whole levels from Advanced Honing, and rejection of fractional T4 character-average inputs. Conversion ranges unchanged.",
@@ -3118,11 +3165,15 @@
     }
   },
   "braceletSource": {
-    "label": "Korean notice repost (November 25, 2026) · published DPS/support roll tiers and preparation guidance",
-    "url": "https://gamebit.co.kr/posts/patch-a59448052e808755af268d543fdce93a"
+    "label": "Official Western notes · accessory eligibility, bracelet tiers and preparation",
+    "url": "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems"
   },
-  "reviewed": "25 November 2026",
+  "reviewed": "4 December 2026",
   "guideSources": [
+    [
+      "Official Western Part 2 notes (December 4, 2026) · primary source",
+      "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems"
+    ],
     [
       "Official November 25 Part 2 notice (original link)",
       "https://lostark.game.onstove.com/News/Notice/Views/13608"
@@ -3435,32 +3486,32 @@
     ]
   ],
   "earlyNotes": {
-    "source": "Earlier November 18 translated developer discussion (supplied by reader). Design intentions, not final rules; November 25 transfer notice takes priority.",
+    "source": "Additional KR information · November developer discussion. Design intentions not confirmed for NA/EU unless stated in the December 4 Western notes. The Western announcement takes priority.",
     "progression": [
       [
         "Short term",
         "3–4 months",
-        "Gear farming • Polish • Ancient option rolls",
+        "Gear farming • Refine • Ancient option rolls",
         "Efficient early gains; gear intended to last about a year."
       ],
       [
         "Mid term",
         "Yearly expansions",
-        "Slot Honing • Mana Infusion rank • Engraving Slot Upgrades",
+        "Slot Honing • Magick Infusion rank • Engraving Slot Upgrades",
         "Gradual upgrades, pity systems and catch-up improvements."
       ],
       [
         "Long term",
         "Long-lasting",
-        "Mana Infusion options • Gems",
+        "Magick Infusion options • Gems",
         "Accessible initial gains; perfect upgrades intended to be expensive."
       ]
     ],
     "gear": [
       [
         "Item level",
-        "Farm gear → obtain duplicates → Polish",
-        "100% success; +5 item levels per Polish, up to five upgrades in the earlier plan. Ancient gear unlocks options."
+        "Farm gear → obtain duplicates → Refine",
+        "100% success; +5 item levels per Refine, up to five upgrades in the earlier plan. Ancient gear unlocks options."
       ],
       [
         "Combat Power",
@@ -3475,7 +3526,7 @@
       ],
       [
         "Winter",
-        "8 Treasure / accessory slots"
+        "8 Artifact / accessory slots"
       ]
     ],
     "infusion": [
