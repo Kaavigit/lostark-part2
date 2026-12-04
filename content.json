@@ -1089,7 +1089,7 @@
             ],
             [
               "Tier 4",
-              "Enemy defense reduction + Ally Attack Power Enhancement Effect; enemy crit resistance reduction + Ally Attack Power Enhancement Effect; enemy crit-damage resistance reduction + Ally Attack Power Enhancement Effect; damage bonus for shielded/protected allies + Ally Attack Power Enhancement Effect."
+              "Enemy defense reduction + Ally Attack Power Enhancement Effect; enemy crit resistance reduction + Ally Attack Power Enhancement Effect; enemy crit-damage resistance reduction + Ally Attack Power Enhancement Effect; damage to enemies for 5 seconds for targets under the Party Effect Protection + Ally Attack Power Enhancement Effect."
             ],
             [
               "Tier 5",
@@ -1106,7 +1106,7 @@
           [
             [
               "Tier 1",
-              "Enemy defense reduction + Ally Attack Power Enhancement Effect; enemy crit resistance reduction + Ally Attack Power Enhancement Effect; enemy crit-damage resistance reduction + Ally Attack Power Enhancement Effect; damage bonus for shielded/protected allies + Ally Attack Power Enhancement Effect."
+              "Enemy defense reduction + Ally Attack Power Enhancement Effect; enemy crit resistance reduction + Ally Attack Power Enhancement Effect; enemy crit-damage resistance reduction + Ally Attack Power Enhancement Effect; damage to enemies for 5 seconds for targets under the Party Effect Protection + Ally Attack Power Enhancement Effect."
             ],
             [
               "Tier 2",
@@ -2031,7 +2031,7 @@
     "Use Rest Bonus Recovery Brews and consume existing rest bonus by running eligible daily content before maintenance. Old rest bonus and Recovery Brews do not carry over.",
     "Spend all Sand of Trial by running Haal’s Hourglass content before maintenance; unused sand is deleted without replacement.",
     "Guild officers: distribute the guild's remaining guild Bloodstones to members before maintenance. Undistributed guild Bloodstones disappear; character-held Sylmael Bloodstones convert to silver at a set ratio (exact rate not provided).",
-    "Apply any unused Jumping Growth / Powerpass style support to the intended character before maintenance; the style-support feature ends.",
+    "Apply unused Style Support from Powerpasses before Part 2 maintenance. The feature is ending; Powerpass sales end December 16, 2026.",
     "Complete any desired achievements in Chaos Dungeon, Chaos Gate, Ebony Cube and Primal Island before they are removed."
   ],
   "source": "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems",
@@ -2045,12 +2045,12 @@
     "sidereal": [
       "Existing Sidereal",
       "Old item level",
-      "New Ella / Polish",
+      "New Elgic Infusion / Refine",
       "New item level"
     ],
     "accessories": [
       "Valid effects",
-      "Ancient DPS / support necklace and rings",
+      "Ancient DPS (all slots) / support necklace & ring",
       "Ancient support earrings"
     ],
     "gems": [
