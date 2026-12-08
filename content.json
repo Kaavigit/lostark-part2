@@ -98,7 +98,7 @@
     [
       "equipment",
       "2. Equipment layout & progression",
-      "16 slots: two weapons, six armor slots, two Artifacts and six accessories. New gear cannot be destroyed, sold or traded. It grants Weapon Power, Vitality, Physical/Magical Defense and Basic Stats. Item-level replacement and slot Honing are separate; Advanced Honing and Special Honing are being removed.",
+      "16 slots: two weapons, six armor slots, two Artifacts and six accessories. New gear cannot be destroyed, sold or traded. It grants Weapon Power, Vitality, Physical/Magical Defense and Basic Stats. Item-level replacement and slot Honing are separate; Advanced Honing and Special Honing are being removed. KR wording correction (8 December 2026): The item levels of the five replacement armor pieces are determined by their corresponding existing equipment pieces, not by equipment-slot item levels. Slot Honing inheritance remains a separate mechanic. No conversion-value change was announced in this correction.",
       [
         [
           "Weapon (2)",
@@ -1508,7 +1508,7 @@
     [
       "raids",
       "10. Raids, Gold & Combat Power",
-      "The Western notes confirm the revised end content lineup and rewards: once all six designated Gold earners finish their weekly Gold rewards, the seventh character onward can earn character-bound Gold from end content. Free View Reward is removed.",
+      "The December 4 Western notes state that once all six designated Gold earners finish their weekly Gold rewards, the seventh character onward can earn character-bound Gold from end content. Free View Reward is removed. KR revision (7 December 2026): Once all six Gold-earning characters have been designated, undesignated characters can earn character-bound Gold from eligible endgame content regardless of whether the six designated characters have completed their weekly Gold rewards. If fewer than six characters are designated, an undesignated character attempting to enter must choose between designation for tradable Gold or remaining undesignated and receiving no Gold. This supersedes the original KR completion-order requirement. The corresponding Western revision has not yet been verified.",
       [
         [
           "Shadow Raid: Witch of Agony, Serca / Belgardin, Arbiter of Death",
@@ -1560,8 +1560,16 @@
               "Adjusted for some end content; exact figures not included."
             ],
             [
-              "7th and subsequent characters",
+              "7th and subsequent characters (Western, December 4 notes)",
               "Character-bound Gold after all six designated Gold earners complete their weekly Gold rewards."
+            ],
+            [
+              "Additional characters (KR, December 7 revision)",
+              "Character-bound Gold once six Gold earners are designated; no prior weekly Gold completion required."
+            ],
+            [
+              "Fewer than six designated Gold earners (KR)",
+              "Undesignated characters must choose designation for tradable Gold or remain undesignated and receive no Gold."
             ],
             [
               "Free View Reward",
@@ -2063,6 +2071,7 @@
     ]
   },
   "history": [
+    "8 Dec 2026 · Incorporated the December 7 official KR Gold reward revision, removing the requirement for all six designated Gold earners to finish their weekly rewards before additional characters can earn character-bound Gold. Clarified designation requirements and the December 8 armor item-level wording correction. Western rules remain separately labeled; conversion figures unchanged.",
     "4 Dec 2026 · Added Smilegate's official global teaser and The Gods Collide countdown. January 20, 2027 is the announced start of the phased update rollout; launch hour, separate publishing handover date and Western Part 2 date remain unconfirmed. Newsletter milestone rewards linked in the countdown details.",
     "4 Dec 2026 · Official Western Part 2 notes now primary source. Updated official terminology, accessory valid-effect rules, full Sidereal Honing transfer, preparation checklist and Powerpass sales deadline. All 40 standard conversion ranges confirmed unchanged. KR-only plans and community speculation retained and labeled.",
     "29 Nov 2026 · Incorporated the official November 27 Korean accessory compensation clarification covering maximum Enlightenment points for T4 Ancient and Relic accessories. Updated eligibility guidance while retaining existing scroll-grade tables. Western implementation remains unconfirmed.",
