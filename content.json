@@ -3,7 +3,7 @@
     [
       "overview",
       "1. Biggest changes & progression roadmap",
-      "Part 2 is officially announced for NA/EU. The December 4 Western notes are the primary reference for this guide. Equipment progression shifts to slots and many systems are consolidated. Release date not announced; details may change.",
+      "Part 2 is officially announced for NA/EU. The December 4 Western notes are the primary reference for this guide. Equipment progression shifts to slots and many systems are consolidated. Release date not announced; details may change. In Korea, Part 2 is scheduled for December 23, 2026, as confirmed in the December 16 maintenance notice and reconfirmed at the December 19 Winter Showcase. Future roadmap features are not necessarily December 23 launch features or confirmed Western changes.",
       [
         [
           "Equipment honing",
@@ -90,6 +90,10 @@
             [
               "December 2 KR shop notice",
               "Mari’s Secret Shop and specified growth, welcome, crystal, card XP and blessing products end sales; specified dye reagents and 28-day Azena’s Blessing are temporarily suspended. This is not a Part 2 launch-date announcement."
+            ],
+            [
+              "December 19 KR Winter Showcase and 2027 Winter Update Roadmap",
+              "Official showcase covers adventure, classes, raids, companions, content, progression and system overhauls. KR December 23 update reconfirmed. Detailed future mechanics remain pending primary-source verification; Western implementation is not confirmed."
             ]
           ]
         ]
@@ -2056,7 +2060,7 @@
     "Complete any desired achievements in Chaos Dungeon, Chaos Gate, Ebony Cube and Primal Island before they are removed."
   ],
   "source": "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems",
-  "status": "Primary source: official Western Part 2 announcement, December 4, 2026. Announced for NA/EU; no release date yet, and details may change before release. Earlier Korean-only plans and community interpretations are labeled separately.",
+  "status": "Primary source: official Western Part 2 announcement, December 4, 2026. KR Part 2 is scheduled for December 23, 2026, reconfirmed during the official December 19 Winter Showcase. The Western Part 2 release date remains unconfirmed and details may change before release. Korean-only plans, future roadmap features and community interpretations are labeled separately.",
   "headers": {
     "conversion": [
       "Old item level",
@@ -2084,6 +2088,7 @@
     ]
   },
   "history": [
+    "20 Dec 2026 · Added official December 19 KR Winter Showcase and 2027 Winter Update Roadmap references. Reconfirmed the December 23 Korean update date and maintained separate Western release status. Detailed showcase mechanics remain pending primary-source verification; existing compensation and conversion figures were not changed.",
     "19 Dec 2026 · Added a full-character standard gear conversion calculator with six current item levels, all 16 inherited Part 2 slots, rarity, Refine levels, and before/after character averages. Existing conversion ranges unchanged.",
     "18 Dec 2026 · Added the KR Ebony Cube correction. NA/EU prep guidance is unchanged.",
     "8 Dec 2026 · Incorporated the December 7 official KR Gold reward revision, removing the requirement for all six designated Gold earners to finish their weekly rewards before additional characters can earn character-bound Gold. Clarified designation requirements and the December 8 armor item-level wording correction. Western rules remain separately labeled; conversion figures unchanged.",
@@ -3226,6 +3231,18 @@
     [
       "November 25 shop announcement",
       "https://m.inven.co.kr/board/lostark/4820/9734?iskin=lostark&vtype=mobile"
+    ],
+    [
+      "December 16 KR maintenance notice — Part 2 release confirmation",
+      "https://lostark.game.onstove.com/News/Notice/Views/13619"
+    ],
+    [
+      "December 19 KR 2026 Winter Showcase (official recording)",
+      "https://www.youtube.com/watch?v=Ym1tt0X5fyI"
+    ],
+    [
+      "December 19 KR 2027 Winter Update Roadmap (official)",
+      "https://lostark.game.onstove.com/Event/Update/261219/RoadMap"
     ]
   ],
   "gearRanges": [
