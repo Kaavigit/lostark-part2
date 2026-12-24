@@ -3,7 +3,7 @@
     [
       "overview",
       "1. Biggest changes & progression roadmap",
-      "Part 2 is officially announced for NA/EU. The December 4 Western notes are the primary reference for this guide. Equipment progression shifts to slots and many systems are consolidated. Release date not announced; details may change. In Korea, Part 2 is scheduled for December 23, 2026, as confirmed in the December 16 maintenance notice and reconfirmed at the December 19 Winter Showcase. Future roadmap features are not necessarily December 23 launch features or confirmed Western changes.",
+      "Part 2 will be applied during NA/EU transition maintenance starting January 18, 2027 (UTC). January 20 is the reopening target; exact times are pending. The December 4 Western notes remain the primary reference for system changes. Equipment progression shifts to slots and many systems are consolidated. In Korea, Part 2 is scheduled for December 23, 2026, as confirmed in the December 16 maintenance notice and reconfirmed at the December 19 Winter Showcase. Future roadmap features are not necessarily December 23 launch features or confirmed Western changes.",
       [
         [
           "Equipment honing",
@@ -60,7 +60,7 @@
           [
             [
               "Part 2",
-              "Officially announced for NA/EU; release date TBA."
+              "Applied during transition maintenance starting January 18, 2027 (UTC). Reopening targeted for January 20; exact times pending."
             ],
             [
               "Powerpass sales",
@@ -2002,7 +2002,7 @@
     [
       "checklist",
       "12. What to do before Part 2 launches",
-      "Official Western preparation recommendations plus practical community advice. Complete before the Part 2 scheduled maintenance (date TBA). Powerpass sales end December 16, 2026. Checklist progress is saved locally; bracelet rolling priorities are not guaranteed scroll grades.",
+      "Official Western preparation recommendations plus practical community advice. Complete before NA/EU transition maintenance starts January 18, 2027 (UTC). Claim pending in-game mail attachments and unclaimed free Product Inventory rewards before maintenance starts. Powerpass sales end December 16, 2026. Checklist progress is saved locally; bracelet rolling priorities are not guaranteed scroll grades.",
       [],
       []
     ],
@@ -2060,7 +2060,7 @@
     "Complete any desired achievements in Chaos Dungeon, Chaos Gate, Ebony Cube and Primal Island before they are removed."
   ],
   "source": "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems",
-  "status": "Primary source: official Western Part 2 announcement, December 4, 2026. KR Part 2 is scheduled for December 23, 2026, reconfirmed during the official December 19 Winter Showcase. The Western Part 2 release date remains unconfirmed and details may change before release. Korean-only plans, future roadmap features and community interpretations are labeled separately.",
+  "status": "Primary source: official Western Part 2 announcement, December 4, 2026. KR Part 2 is scheduled for December 23, 2026, reconfirmed during the official December 19 Winter Showcase. Part 2 will be applied during NA/EU transition maintenance starting January 18, 2027 (UTC). January 20 is the reopening target; exact times are pending. Korean-only plans, future roadmap features and community interpretations are labeled separately.",
   "headers": {
     "conversion": [
       "Old item level",
@@ -2088,6 +2088,7 @@
     ]
   },
   "history": [
+    "24 Dec 2026 · Added official NA/EU Part 2 transition timing and the pre-maintenance claim deadline. January 20 is the reopening target; exact times are pending.",
     "20 Dec 2026 · Added official December 19 KR Winter Showcase and 2027 Winter Update Roadmap references. Reconfirmed the December 23 Korean update date and maintained separate Western release status. Detailed showcase mechanics remain pending primary-source verification; existing compensation and conversion figures were not changed.",
     "19 Dec 2026 · Added a full-character standard gear conversion calculator with six current item levels, all 16 inherited Part 2 slots, rarity, Refine levels, and before/after character averages. Existing conversion ranges unchanged.",
     "18 Dec 2026 · Added the KR Ebony Cube correction. NA/EU prep guidance is unchanged.",
@@ -3203,6 +3204,10 @@
     [
       "Official Western Part 2 notes (December 4, 2026) · primary source",
       "https://www.playlostark.com/en-us/news/articles/part-2-changes-gear-growth-systems"
+    ],
+    [
+      "Official Western transition dates and preparation (December 21, 2026)",
+      "https://www.playlostark.com/en-us/news/articles/transition-key-dates"
     ],
     [
       "Official November 25 Part 2 notice (original link)",
